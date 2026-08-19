@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Louder Than Time Tapes</title>
+  <meta name="description" content="The Louder Than Time Tapes">
+  <style>
+    :root {
+      --bg: #f7f5ef;
+      --ink: #171717;
+      --muted: #6f6b63;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      padding: 32px 20px;
+    }
+
+    main {
+      width: min(92vw, 520px);
+      text-align: center;
+      animation: fadeIn 900ms ease-out both;
+    }
+
+    .cassette {
+      display: block;
+      width: min(100%, 430px);
+      height: auto;
+      margin: 0 auto 34px;
+    }
+
+    .play {
+      display: inline-block;
+      padding: 13px 28px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      color: var(--ink);
+      background: transparent;
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+    }
+
+    .play:hover,
+    .play:focus-visible {
+      background: var(--ink);
+      color: var(--bg);
+      transform: translateY(-1px);
+    }
+
+    .instagram {
+      display: block;
+      width: fit-content;
+      margin: 24px auto 0;
+      color: var(--muted);
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+    }
+
+    .instagram:hover,
+    .instagram:focus-visible {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 24px 18px; }
+      .cassette { margin-bottom: 28px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      main { animation: none; }
+      .play { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img
+      class="cassette"
+      src="cassette.png"
+      alt="A cassette tape labelled For Cherry"
+    >
+
+    <a class="play" href="tape-one.pdf">
+      Press Play
+    </a>
+
+    <a
+      class="instagram"
+      href="https://www.instagram.com/thelouderthantimetapes/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Visit The Louder Than Time Tapes on Instagram"
+    >
+      @thelouderthantimetapes
+    </a>
+  </main>
+</body>
+</html>
